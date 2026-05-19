@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoStudy – Sustainable Learning for a Smarter Future</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --primary: #2f7d4a;
+            --secondary: #e5f4ec;
+            --accent: #f4b400;
+            --text: #233238;
+            --bg: #ffffff;
+            --muted: #6b7b83;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1f5a34, #3ca86a);
+            color: #fff;
+            padding: 40px 20px;
+        }
+        header .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        header h1 {
+            margin: 0 0 10px;
+            font-size: 2.4rem;
+        }
+        header p {
+            margin: 0;
+            font-size: 1.1rem;
+            max-width: 650px;
+        }
+        nav {
+            background-color: #f7faf8;
+            border-bottom: 1px solid #dde7e0;
+        }
+        nav .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+        nav a.logo {
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+        main {
+            max-width: 1000px;
+            margin: 20px auto 40px;
+            padding: 0 20px;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        .lead {
+            background-color: var(--secondary);
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .lead p {
+            margin: 0;
+            font-size: 1.05rem;
+        }
+        .image-block {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+        .image-placeholder {
+            flex: 1 1 260px;
+            min-height: 180px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #d9efe3, #b7e0c7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-weight: 600;
+            text-align: center;
+            padding: 15px;
+        }
+        .image-description {
+            flex: 1 1 260px;
+        }
+        .experience-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+            gap: 20px;
+        }
+        @media (max-width: 768px) {
+            .experience-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .testimonial {
+            background-color: #f8fbf9;
+            border-left: 4px solid var(--primary);
+            padding: 15px 18px;
+            border-radius: 4px;
+            font-style: italic;
+        }
+        .testimonial span {
+            display: block;
+            margin-top: 8px;
+            font-style: normal;
+            font-weight: 600;
+            color: var(--muted);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .feature-card {
+            border: 1px solid #e0ebe4;
+            border-radius: 8px;
+            padding: 12px 14px;
+            background-color: #fbfdfc;
+        }
+        .feature-card h3 {
+            margin-top: 0;
+            margin-bottom: 6px;
+            font-size: 1rem;
+            color: var(--primary);
+        }
+        .contact-box {
+            border-radius: 8px;
+            border: 1px solid #dde7e0;
+            padding: 15px 18px;
+            background-color: #f9fbfa;
+        }
+        .contact-box p {
+            margin: 4px 0;
+        }
+        .discussion {
+            background-color: #f4f8f5;
+            border-radius: 8px;
+            padding: 18px;
+        }
+        .discussion p {
+            margin: 0 0 10px;
+        }
+        footer {
+            border-top: 1px solid #dde7e0;
+            padding: 15px 20px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+        .btn-primary {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 8px 16px;
+            background-color: var(--primary);
+            color: #fff;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+        .btn-primary:hover {
+            background-color: #25613a;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <a href="#top" class="logo">EcoStudy</a>
+        <ul>
+            <li><a href="#lead">Overview</a></li>
+            <li><a href="#image">Visual</a></li>
+            <li><a href="#experience">Story</a></li>
+            <li><a href="#product">Product</a></li>
+            <li><a href="#discussion">Join the Conversation</a></li>
+        </ul>
+    </div>
+</nav>
+
+<header id="top">
+    <div class="container">
+        <h1>EcoStudy: Sustainable Learning for a Smarter Future</h1>
+        <p>
+            EcoStudy is a sustainability‑focused digital learning companion designed for students and professionals who want to stay
+            organized, motivated, and environmentally responsible. Built at the intersection of education, technology, and sustainable
+            personal development, EcoStudy transforms everyday study habits into eco‑friendly routines—helping learners grow with
+            purpose while reducing their environmental footprint.
+        </p>
+        <a href="#product" class="btn-primary">Discover EcoStudy</a>
+    </div>
+</header>
+
+<main>
+    <!-- 1. Lead Paragraph -->
+    <section id="lead" class="lead">
+        <h2>Lead Paragraph – Our Brand Promise</h2>
+        <p>
+            EcoStudy is more than a study app; it is a sustainable learning ecosystem. By combining goal tracking, reflective journaling,
+            and eco‑challenges, EcoStudy helps you stay on top of your academic and professional life while building habits that are
+            kinder to the planet. Every feature is designed to support clarity, focus, and environmental responsibility.
+        </p>
+    </section>
+
+    <!-- 2. Relevant Image (Described) -->
+    <section id="image">
+        <h2>Visualizing EcoStudy</h2>
+        <div class="image-block">
+            <div class="image-placeholder">
+                EcoStudy Dashboard Mockup<br>
+                (Insert your app screenshot or illustration here)
+            </div>
+            <div class="image-description">
+                <p>
+                    Imagine a sleek tablet screen displaying EcoStudy’s dashboard: calming green tones, leaf‑shaped icons, and a progress
+                    bar showing <strong>“This Week’s Eco Impact.”</strong> A small badge in the corner reads:
+                    <em>“You saved 12 sheets of paper!”</em>
+                </p>
+                <p>
+                    The device rests on a minimalist desk with a bamboo pen, a reusable water bottle, and a laptop running EcoStudy.
+                    This scene captures the essence of the product—clarity, mindfulness, and environmental responsibility. Whether you
+                    are planning your week, reflecting on your progress, or completing an eco‑challenge, EcoStudy visually reinforces
+                    the connection between productivity and sustainability.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Personal Experience + Testimonial -->
+    <section id="experience">
+        <h2>Entrepreneur Story & User Experience</h2>
+        <div class="experience-grid">
+            <div>
+                <h3>My Journey as the Entrepreneur</h3>
+                <p>
+                    As the Sustainability &amp; Product Development Coordinator for EcoStudy, I guide the creation and refinement of our
+                    digital platform. My work blends user research, eco‑design principles, and product strategy. I spend my days
+                    interviewing students, testing prototypes, and designing features that make learning both efficient and
+                    environmentally conscious.
+                </p>
+                <p>
+                    Every decision—from interface layout to eco‑challenge design—is grounded in the belief that learning tools should
+                    support both personal growth and planetary well‑being. EcoStudy was born from a simple observation: many learners
+                    struggle with organization and motivation, and most tools ignore the emotional and environmental dimensions of
+                    learning. EcoStudy exists to change that.
+                </p>
+            </div>
+            <div>
+                <h3>Testimonial – A Student’s Perspective</h3>
+                <div class="testimonial">
+                    “EcoStudy completely transformed how I study. I used to rely on sticky notes and printed planners, but now everything
+                    is in one place—and I’m saving paper every week. The eco‑challenges keep me motivated, and the reflective journal
+                    helps me stay grounded during stressful semesters. It’s the first study app that actually feels like it cares about
+                    me and the planet.”
+                    <span>— Alicia R., University Student</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Main Body – Product Information -->
+    <section id="product">
+        <h2>EcoStudy Product Overview</h2>
+        <p>
+            EcoStudy is a digital learning platform designed to help users stay organized while adopting low‑waste, sustainable study
+            habits. It combines productivity tools with environmental awareness, making it the first study companion that supports both
+            academic success and eco‑friendly living. Whether you are a student, lifelong learner, or busy professional, EcoStudy
+            provides a structured yet flexible space to plan, reflect, and grow.
+        </p>
+
+        <div class="features">
+            <div class="feature-card">
+                <h3>Goal Tracking</h3>
+                <p>
+                    Set academic, personal, and sustainability goals with clear milestones and progress analytics. Visual dashboards
+                    help you see how your daily actions contribute to long‑term growth.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Reflective Journaling</h3>
+                <p>
+                    Daily prompts encourage mindful reflection on your learning, energy levels, and emotional well‑being. Build a
+                    habit of self‑awareness that supports resilience and focus.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Eco‑Challenges</h3>
+                <p>
+                    Engage in simple, practical eco‑challenges that reduce waste, energy use, and carbon impact—such as paper‑free
+                    days, low‑energy study sessions, or mindful consumption tasks.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Carbon‑Light Routines</h3>
+                <p>
+                    Receive personalized suggestions based on your habits, such as optimal times to study using natural light or
+                    low‑energy device settings to reduce your footprint.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Formats &amp; Access</h3>
+                <p>
+                    Available as a mobile app (iOS/Android), browser version, and downloadable desktop app. Sync across devices so
+                    your goals and reflections are always within reach.
+                </p>
+            </div>
+            <div class="feature-card">
+                <h3>Security &amp; Support</h3>
+                <p>
+                    Encrypted cloud storage, optional offline mode, built‑in tutorials, and a supportive community forum ensure a safe
+                    and guided experience for all users.
+                </p>
+            </div>
+        </div>
+
+        <h3>Contact & Coordinates</h3>
+        <div class="contact-box">
+            <p><strong>Email:</strong> contact@ecostudy.app</p>
+            <p><strong>Website:</strong> www.ecostudy.app</p>
+            <p><strong>Location:</strong> Portmore, Jamaica</p>
+            <p><strong>Instagram:</strong> @EcoStudyOfficial</p>
+        </div>
+    </section>
+
+    <!-- 5. Discussion Question -->
+    <section id="discussion" class="discussion">
+        <h2>Join the Conversation</h2>
+        <p>
+            What study habits do you wish you could make more sustainable—and how could EcoStudy help you transform them into
+            long‑term, eco‑friendly routines?
+        </p>
+        <p>
+            Share your thoughts, ideas, or experiences. Your feedback can shape future features and help us build a learning tool that
+            truly serves both people and the planet.
+        </p>
+    </section>
+</main>
+
+<footer>
+    &copy; <span id="year"></span> EcoStudy. Sustainable Learning for a Smarter Future.
+</footer>
+
+<script>
+    // Simple script to keep the footer year current
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
